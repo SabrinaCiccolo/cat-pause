@@ -10,7 +10,9 @@ internet permission, so it cannot send anything anywhere.
 - see which app is open, so it can show a pause before the apps you chose;
 - in YouTube and Instagram only, and only when you block Shorts or Reels, check whether
   the Shorts or Reels player is on screen (by the names of the views, not their content);
-- go back or to the home screen when an app or a section is blocked.
+- go back or to the home screen when an app or a section is blocked;
+- only if you turn on Protection, read the text of the system Settings screens to close the
+  pages that would uninstall or stop Cat Pause, or change the date and time.
 
 It does not read what you type, messages, passwords or any other content, and it does not
 keep a history of what you do.
@@ -22,6 +24,10 @@ while its service was off. Only today's total is used; nothing is stored or shar
 **Data stored on the phone.** Your groups and settings, and daily counts: pauses shown, apps
 opened and left, screen time today, kibbles and items. They are kept in the app's private
 storage, are not backed up to the cloud and are deleted when you uninstall the app.
+
+**Device admin (optional).** If you turn on uninstall protection, Cat Pause asks to be a
+device admin app. It uses no admin powers: it only makes Android refuse to uninstall it until
+you turn the protection off.
 
 **Notifications.** Used only to tell you that the cat stopped working, that time is up or
 that a focus session ended.

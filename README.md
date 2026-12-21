@@ -11,11 +11,13 @@ No ads, no analytics, no account and no internet access: everything stays on you
 - **Groups**: put one or more apps in a group (Social, Games…) with one set of limits.
 - **Pause**: a breathing countdown that grows with each open of the day, a short question,
   then **Leave it** or **Open for N minutes**.
-- **Limits**: opens a day, longest session, blocked hours.
+- **Limits**: time a day, opens a day, longest session.
+- **Schedule**: blocked hours or limit hours, each on the days you choose.
 - **Block only a part**: YouTube Shorts, Instagram Reels, or TikTok.
 - **Alternatives**: open another app instead, or take a tiny break.
 - **Bedtime** and **Focus** (one tap on the widget).
-- **Strict mode**: easier rules need a 3 second hold and start the next day.
+- **Lock**: wait a timer before changing a group or the settings.
+- **Protection**: optional uninstall and date & time protection.
 - **Kibbles**: leaving apps and staying within limits feeds the cat and buys it a scarf, a hat and more.
 - **Widgets** and six soft color themes.
 
